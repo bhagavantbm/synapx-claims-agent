@@ -1,0 +1,9 @@
+
+Policy Number: POL12345
+Policy Holder: Ramesh Kumar
+Date of Loss: 12/08/2024
+Time: 10:30 AM
+Location: Bengaluru
+Description: Minor accident, no injury involved
+Claim Type: Vehicle
+Estimated Damage: 18000

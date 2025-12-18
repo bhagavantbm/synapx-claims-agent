@@ -1,0 +1,16 @@
+{
+  "sourceFile": "sample-fnol.txt",
+  "extractedFields": {
+    "policyNumber": "POL12345",
+    "policyHolder": "Ramesh Kumar",
+    "dateOfLoss": "12/08/2024",
+    "time": "10:30 AM",
+    "location": "Bengaluru",
+    "description": "Minor accident, no injury involved",
+    "claimType": "Vehicle",
+    "estimatedDamage": 18000
+  },
+  "missingFields": [],
+  "recommendedRoute": "Fast-track",
+  "reasoning": "Low estimated damage"
+}

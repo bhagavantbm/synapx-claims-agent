@@ -1,0 +1,10 @@
+
+{
+  "name": "synapx-claims-agent",
+  "version": "1.1.0",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": {
+    "pdf-parse": "^1.1.1"
+  }
+}
